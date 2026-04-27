@@ -1,0 +1,5 @@
+# HireNearby - Production App
+User-agent: *
+Allow: /
+
+Sitemap: /sitemap.xml

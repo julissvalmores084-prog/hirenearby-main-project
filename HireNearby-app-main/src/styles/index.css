@@ -1,0 +1,50 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Production App Optimization - Remove all external traces */
+body {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: auto;
+}
+
+/* Hide any potential editor overlays, frames, or watermarks */
+iframe[src*="editor"],
+iframe[src*="overlay"],
+iframe[src*="figma"],
+div[role="presentation"],
+div[data-testid],
+div[aria-label*="editor"],
+div[aria-label*="overlay"],
+div[aria-label*="figma"],
+div[class*="figma"],
+div[id*="figma"],
+a[href*="figma.com"],
+img[alt*="figma"],
+[data-figma],
+[class*="watermark"],
+[id*="watermark"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Ensure app takes full viewport */
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  position: relative;
+  z-index: 0;
+}
+
+/* Optimize for production performance */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "com.hirenearby.app",
+  "appName": "HireNearby",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
